@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, sans-serif;
+  --font-mono: 'Courier New', Courier, monospace;
+  --color-neon-cyan: #00f3ff;
+  --color-neon-pink: #ff00ff;
+  --color-neon-green: #39ff14;
+  --color-bg-dark: #050505;
+  --color-surface: #121212;
+}
+
+body {
+  @apply bg-bg-dark text-white font-sans antialiased overflow-hidden m-0 flex items-center justify-center w-screen h-screen;
+}
